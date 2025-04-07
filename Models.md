@@ -27,6 +27,7 @@ All model classes are [dataclasses](https://docs.python.org/3/library/dataclasse
 
 - Data group to store hash header, excludes and values
 - Implements calculating hashes, getting digest values and verifying signatures
+- See [Verification](Verification) for more information
 
 ### Boot Registry
 
