@@ -61,4 +61,4 @@ Please see the following snippet from `igelfs.__init__` for a description of the
 
 ### Further Reading
 
-For more information about these data structures, see [Models](Models.md).
+For more information about these data structures, see [Models](Models).
