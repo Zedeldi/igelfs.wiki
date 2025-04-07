@@ -18,16 +18,16 @@ Currently, it supports:
 
 ### Documentation
 
-To get started, head over to [Usage](Usage.md).
+To get started, head over to [Usage](Usage).
 
 For other documentation, check out the wiki page for the relevant topic:
-- [Filesystem](Filesystem.md)
-- [Models](Models.md)
-- [Verification](Verification.md)
-- [Boot Process](Boot-Process.md)
-- [Encrypted Partitions](Encrypted-Partitions.md)
-- [LXOS](LXOS.md)
-- [Testing](Testing.md)
+- [Filesystem](Filesystem)
+- [Models](Models)
+- [Verification](Verification)
+- [Boot Process](Boot-Process)
+- [Encrypted Partitions](Encrypted-Partitions)
+- [LXOS](LXOS)
+- [Testing](Testing)
 
 ### Donate
 
