@@ -46,3 +46,19 @@ Extract partitions 1, 2 and 250-255 to directory: `igelfs-cli extract --partitio
 Convert filesystem to GPT disk image (requires root for `losetup`): `sudo igelfs-cli convert /path/to/target /path/to/filesystem`
 
 For more information about a specific sub-command, run `igelfs-cli <command> --help`
+
+### Logging
+
+The log level can be specified with `--log-level`.
+
+Use `INFO` for simple progress information.
+`DEBUG` will print a _lot_ of output - you have been warned.
+
+### Binary
+
+A static binary can be built, e.g. for running on IGEL OS without the required libraries/Python version, using [PyInstaller](https://pypi.org/project/pyinstaller/) and [StaticX](https://pypi.org/project/staticx/):
+
+```sh
+pyinstaller -F --name "igelfs-cli" igelfs/cli.py
+staticx "igelfs-cli" "igelfs-cli-static"
+```
