@@ -39,6 +39,8 @@ sudo igelfs-cli registry get \
 
 Get encryption key (as hexadecimal) for partition minor 255: `igelfs-cli keys 255 --hex /path/to/filesystem`
 
+Update filesystem with firmware archive: `igelfs-cli update /path/to/firmware /path/to/filesystem`
+
 Rebuild filesystem to target: `igelfs-cli rebuild /path/to/target /path/to/filesystem`
 
 Extract partitions 1, 2 and 250-255 to directory: `igelfs-cli extract --partitions 1,2,250-255 /path/to/directory/ /path/to/filesystem`
