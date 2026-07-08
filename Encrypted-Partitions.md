@@ -71,7 +71,7 @@ This master key is then used to decrypt each key in the same way.
 Use `igelfs.kml.Keyring` and `KmlConfig` to manage these keys in an abstract manner:
 
 ```py
-keyring  = Keyring.from_filesystem(filesystem)
+keyring = Keyring.from_filesystem(filesystem)
 keyring.get_keys()
 keyring.get_key(255)
 ```
